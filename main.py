@@ -2,6 +2,7 @@ import argparse
 import datetime
 import json
 import os
+import sys
 import webbrowser
 from services.readings_service import ReadingsService, build_celebration_link
 from services.theme_service import ThemeService
@@ -56,7 +57,7 @@ def main():
         saint_data = readings_svc.get_saint(date_str)
     except Exception as e:
         print(f"❌ Error fetching readings: {e}")
-        return
+        raise SystemExit(1)
 
     # 2. Get Theme
     theme_svc = ThemeService()
@@ -83,7 +84,7 @@ def main():
         ai_output = ai_svc.generate_reflection(ai_context)
     except Exception as e:
         print(f"❌ AI Generation failed: {e}")
-        return
+        raise SystemExit(1)
 
     # 5. Build HTML
     print("📧 Building HTML email...")
