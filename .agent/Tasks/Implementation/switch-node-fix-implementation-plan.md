@@ -233,7 +233,7 @@ Replace Switch node with two IF nodes in sequence:
 ```bash
 curl -X PUT "https://n8n.whitepine-tech.com/api/v1/workflows/h2DLuz8HuZKuLZhq" \
   -H "Content-Type: application/json" \
-  -H "X-N8N-API-KEY: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJmMDgxMTM3OC0wYjViLTRhZGQtOTkwMi01OTJiZTIwOTZkMjEiLCJpc3MiOiJuOG4iLCJhdWQiOiJwdWJsaWMtYXBpIiwiaWF0IjoxNzYxNDI2ODAxfQ.vAhvKbvpGFTlYbmnOCs3TLIgAe5cLeR4aPviF7Wc2q4" \
+  -H "X-N8N-API-KEY: <REDACTED-N8N-API-KEY>" \
   -d @"Daily Spiritual Email - FIXED-v2.json"
 ```
 
@@ -253,7 +253,7 @@ curl -X PUT "https://n8n.whitepine-tech.com/api/v1/workflows/h2DLuz8HuZKuLZhq" \
 
 ```bash
 curl -s "https://n8n.whitepine-tech.com/api/v1/workflows/h2DLuz8HuZKuLZhq" \
-  -H "X-N8N-API-KEY: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJmMDgxMTM3OC0wYjViLTRhZGQtOTkwMi01OTJiZTIwOTZkMjEiLCJpc3MiOiJuOG4iLCJhdWQiOiJwdWJsaWMtYXBpIiwiaWF0IjoxNzYxNDI2ODAxfQ.vAhvKbvpGFTlYbmnOCs3TLIgAe5cLeR4aPviF7Wc2q4" \
+  -H "X-N8N-API-KEY: <REDACTED-N8N-API-KEY>" \
   | python3 -c "import sys, json; d=json.load(sys.stdin); switch=[n for n in d['data']['nodes'] if n['type']=='n8n-nodes-base.switch'][0]; print('Type Validation:', switch['parameters']['rules']['values'][0]['conditions']['options']['typeValidation'])"
 ```
 
