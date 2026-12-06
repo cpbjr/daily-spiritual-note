@@ -78,7 +78,7 @@
 12. **Send email** (`n8n-nodes-base.emailSend` v2.1)
     - Purpose: Delivers final email via Gmail SMTP
     - From: christopher.bisgaard@gmail.com
-    - To: cpbjr@mac.com
+    - To: the configured recipient
     - Credentials: Google SMTP account
 
 ---
@@ -195,7 +195,7 @@ Schedule Trigger
 - **Execution Time:** ~8-12 seconds per run
 - **Daily Schedule:** 4:00 AM EST (9:00 AM UTC)
 - **Success Rate:** 100% since Switch node fix (October 26, 2025)
-- **Email Delivery:** christopher.bisgaard@gmail.com → cpbjr@mac.com
+- **Email Delivery:** the sending account → the configured recipient
 - **Token Cost:** <$0.001 per execution (with Grok-4)
 
 ---

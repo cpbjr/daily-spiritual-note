@@ -73,7 +73,7 @@
                 v
         ┌───────────────┐
         │  Send email   │ (Gmail SMTP)
-        │  (Email Send) │ christopher.bisgaard@gmail.com → cpbjr@mac.com
+        │  (Email Send) │ the sending account → the configured recipient
         └───────────────┘
 ```
 
@@ -286,7 +286,7 @@ System Prompt:
 **Node:** Send email
 **Method:** Gmail SMTP
 **From:** christopher.bisgaard@gmail.com
-**To:** cpbjr@mac.com
+**To:** the configured recipient
 **Subject:** "Daily Spiritual Email for {today}"
 **Content-Type:** HTML
 

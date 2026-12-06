@@ -6,16 +6,16 @@
 
 ## Overview
 
-Daily Catholic readings delivery with AI-generated spiritual content. Python cron job on Hetzner (whitepine), deployed automatically via GitHub Actions on push to main.
+Daily Catholic readings delivery with AI-generated spiritual content. Python cron job on a private VPS, deployed automatically via GitHub Actions on push to main.
 
 ## Quick Reference
 
 | Item | Value |
 |------|-------|
-| Production path | `/home/deploy/daily-summary` |
+| Production path | `<APP_DIR>` (private ops note, not in this repo) |
 | Schedule | 4:00 AM MDT (10:00 UTC) daily |
 | AI model | Nous `Hermes-4-405B` (primary), xAI `grok-4.20-0309-reasoning` (fallback) |
-| Email | cpbjr@mac.com → cpbjr@mac.com |
+| Email | the address configured in `.env` |
 | Readings API | https://cpbjr.github.io/catholic-readings-api/ |
 
 ## Tech Stack
@@ -23,7 +23,7 @@ Daily Catholic readings delivery with AI-generated spiritual content. Python cro
 - **Python 3.12** — core application
 - **Nous Research Hermes** — AI generation (xAI Grok as fallback)
 - **SMTP** — Apple iCloud Mail
-- **Deployment** — GitHub Actions → SSH → git pull on whitepine
+- **Deployment** — GitHub Actions → SSH → git pull on the server
 
 ## Documentation
 

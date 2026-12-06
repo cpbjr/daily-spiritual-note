@@ -22,15 +22,14 @@ Each morning the script pulls the day's Catholic readings from the GitHub Pages 
 |-------|--------|
 | Language | Python 3.12 |
 | AI | xAI `grok-4.3` via Hermes `xai-oauth` (primary), Nous `Hermes-4-405B` (fallback), Google Gemini (optional) |
-| Email | Apple iCloud SMTP (`cpbjr@mac.com`) |
+| Email | Apple iCloud SMTP (address set in `.env`) |
 | Readings API | `https://cpbjr.github.io/catholic-readings-api/` |
-| Server | Hetzner beefy (`5.78.152.85`), user `buduser` |
-| Deployment | GitHub Actions → `git pull` on beefy |
+| Hosting | a private VPS, deployed by GitHub Actions over SSH |
 | Schedule | Hermes cron at 4:00 AM Mountain (`daily-spiritual-note.sh`) |
 
 ## Deployment
 
-Push to `main` → GitHub Action SSHes into beefy → `git pull` → live in ~30s.
+Push to `main` → GitHub Action SSHes into the server → `git pull` → live in ~30s.
 
 See [`.agent/SOPs/deployment-procedure.md`](.agent/SOPs/deployment-procedure.md) for full details.
 
