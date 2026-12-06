@@ -190,7 +190,7 @@ Get Saint → Switch Node
 **Deployment Location:** Whitepine Tech n8n server
 **Server URL:** https://n8n.whitepine-tech.com
 **Workflow ID:** h2DLuz8HuZKuLZhq
-**File Location:** `/home/cpbjr/Documents/AI_Automation/Projects/Daily Summary/Daily Spiritual Email.json`
+**File Location:** the archived workflow export under `Documentation/Archive/`
 
 **Schedule:**
 - Trigger: 4:00 AM EST daily (Schedule Trigger node)
@@ -203,7 +203,7 @@ Get Saint → Switch Node
 **Email Configuration:**
 - Service: Gmail SMTP
 - From: christopher.bisgaard@gmail.com
-- To: cpbjr@mac.com
+- To: the configured recipient
 - Credentials: Gmail SMTP (credential ID: 02p2se41k0UMRSBZ)
 
 ---
